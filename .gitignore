@@ -1,3 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / cache files
+*.npz
+*.npy
+*.pkl
+*.h5
+*.hdf5
+
+# Audio
 *.wav
+*.mp3
+*.flac
+
+# MIDI (keep tracked test files in Final/Test Songs/Midi_File/)
+*.mid
+
+# Environment
 .env
-.mid
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
